@@ -2,7 +2,8 @@
 
 from __future__ import annotations
 
-from typing import Any, Callable, Sequence
+from collections.abc import Callable, Sequence
+from typing import Any
 
 from gemma4_swe_agent.training.lr_schedule import apply_learning_rate
 from gemma4_swe_agent.training.packed_attention import forward_pooled_ce_loss, make_packed_batch

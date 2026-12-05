@@ -2,7 +2,8 @@
 
 from __future__ import annotations
 
-from typing import Any, Sequence
+from collections.abc import Sequence
+from typing import Any
 
 from gemma4_swe_agent.training.policy_ce import IGNORE_INDEX, active_count, reduce_mean_losses
 

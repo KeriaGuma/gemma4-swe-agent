@@ -4,8 +4,8 @@ from __future__ import annotations
 
 import argparse
 import json
+from collections.abc import Sequence
 from pathlib import Path
-from typing import Sequence
 
 from gemma4_swe_agent.evaluation.compaction_audit import audit_request_sequence
 from gemma4_swe_agent.evaluation.isolation import assert_manifest_isolation, resolve_default_registry

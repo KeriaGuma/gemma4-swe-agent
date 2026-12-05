@@ -3,7 +3,8 @@
 from __future__ import annotations
 
 import math
-from typing import Any, Sequence
+from collections.abc import Sequence
+from typing import Any
 
 from gemma4_swe_agent.rl.token_tree import count_flat_input_tokens, make_trees
 
@@ -18,9 +19,8 @@ def compute_group_advantages(
     if not rewards:
         raise ValueError("Group rewards must be non-empty")
     vals = [float(r) for r in rewards]
-    if require_mixed_binary:
-        if set(vals) != {0.0, 1.0}:
-            raise ValueError(f"Expected mixed binary group rewards {{0, 1}}, got {set(vals)}")
+    if require_mixed_binary and set(vals) != {0.0, 1.0}:
+        raise ValueError(f"Expected mixed binary group rewards {{0, 1}}, got {set(vals)}")
     mean = sum(vals) / len(vals)
     variance = sum((r - mean) ** 2 for r in vals) / len(vals)
     std = math.sqrt(variance)

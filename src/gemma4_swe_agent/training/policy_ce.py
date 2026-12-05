@@ -8,12 +8,13 @@ ignored.
 
 from __future__ import annotations
 
-from copy import deepcopy
-from fractions import Fraction
 import hashlib
 import json
 import random
-from typing import Any, Sequence
+from collections.abc import Sequence
+from copy import deepcopy
+from fractions import Fraction
+from typing import Any
 
 LOSS_NAME = "assistant_token_ce"
 IGNORE_INDEX = -100

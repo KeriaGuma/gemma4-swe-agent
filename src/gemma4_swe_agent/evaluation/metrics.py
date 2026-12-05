@@ -2,11 +2,12 @@
 
 from __future__ import annotations
 
-from collections import Counter
 import json
-from pathlib import Path
 import statistics
-from typing import Any, Sequence
+from collections import Counter
+from collections.abc import Sequence
+from pathlib import Path
+from typing import Any
 
 
 def is_strict_success(

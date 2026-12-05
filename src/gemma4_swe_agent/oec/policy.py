@@ -12,7 +12,8 @@ from __future__ import annotations
 import json
 import re
 import shlex
-from typing import Any, Sequence
+from collections.abc import Sequence
+from typing import Any
 
 from gemma4_swe_agent.oec.diagnostics import detect_repetition
 

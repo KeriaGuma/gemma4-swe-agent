@@ -2,11 +2,12 @@
 
 from __future__ import annotations
 
-from collections import Counter
 import json
 import math
 import re
-from typing import Any, Sequence
+from collections import Counter
+from collections.abc import Sequence
+from typing import Any
 
 
 def replay_messages(trace: dict[str, Any], before_step: int) -> list[dict[str, Any]]:

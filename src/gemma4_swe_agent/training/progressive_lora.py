@@ -10,9 +10,9 @@ along dim 0 and `lora_B` along dim 1 yields an exact single rank-`r1+r2` adapter
 
 from __future__ import annotations
 
-from copy import deepcopy
 import hashlib
 import json
+from copy import deepcopy
 from pathlib import Path
 from typing import Any
 
@@ -105,7 +105,7 @@ def concatenate_adapters(parent_dir: Path, delta_dir: Path, output_dir: Path, se
         combined[key] = merged
 
     output_rank = r_parent + r_delta
-    output_alpha = int(round(scale_parent * output_rank))
+    output_alpha = round(scale_parent * output_rank)
     output_dir.mkdir(parents=True)
     out_cfg = deepcopy(delta_cfg)
     out_cfg.update(r=output_rank, lora_alpha=output_alpha, inference_mode=True)

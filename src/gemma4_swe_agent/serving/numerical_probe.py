@@ -10,9 +10,10 @@ from __future__ import annotations
 
 import json
 import time
-from typing import Any, Callable, Mapping, Sequence
 import urllib.error
 import urllib.request
+from collections.abc import Callable, Mapping, Sequence
+from typing import Any
 
 DEFAULT_PROBE_PROMPTS: tuple[str, ...] = (
     "Find and fix an off-by-one error in this Python function: def count(xs): return len(xs)-1",

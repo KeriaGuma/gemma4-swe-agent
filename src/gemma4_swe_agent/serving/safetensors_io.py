@@ -6,12 +6,12 @@ or auditing tensor bytes, shapes, dtypes, and SHA-256 digests.
 
 from __future__ import annotations
 
-from dataclasses import dataclass
 import hashlib
 import json
-from pathlib import Path
 import struct
-from typing import Mapping
+from collections.abc import Mapping
+from dataclasses import dataclass
+from pathlib import Path
 
 
 @dataclass(frozen=True)

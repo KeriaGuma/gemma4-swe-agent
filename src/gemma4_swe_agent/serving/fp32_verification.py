@@ -10,8 +10,9 @@ Implements the numerical checks specified in `configs/protocols/lora-verificatio
 from __future__ import annotations
 
 import hashlib
+from collections.abc import Mapping, Sequence
 from pathlib import Path
-from typing import Any, Mapping, Sequence
+from typing import Any
 
 
 def compare_logit_vectors(
@@ -142,7 +143,7 @@ def verify_saved_safetensors_state(model: Any, folder: Path) -> dict[str, Any]:
     paths: dict[str, Path] = {}
     for shard in sorted(Path(folder).glob("*.safetensors")):
         with safe_open(str(shard), framework="pt", device="cpu") as reader:
-            for key in reader.keys():
+            for key in reader.keys():  # noqa: SIM118 (safe_open is not directly iterable)
                 if key in paths:
                     raise AssertionError(f"Duplicate serialized tensor key across shards: {key}")
                 paths[key] = shard

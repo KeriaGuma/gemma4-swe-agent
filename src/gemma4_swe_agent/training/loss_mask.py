@@ -11,8 +11,9 @@ Addresses two empirically validated failure modes:
 
 from __future__ import annotations
 
+from collections.abc import Sequence
 from copy import deepcopy
-from typing import Any, Sequence
+from typing import Any
 
 from gemma4_swe_agent.training.policy_ce import IGNORE_INDEX
 
