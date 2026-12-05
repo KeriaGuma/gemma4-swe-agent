@@ -1,0 +1,199 @@
+{
+  "hardware": "Single consumer NVIDIA RTX 4090 (48GB)",
+  "model": "gemma-4-31b-it-qat-w4a16-ct (text-only Gemma4ForCausalLM override)",
+  "memory_footprint": {
+    "text_only_w4a16_weights_gib": 18.54,
+    "with_dynamic_lora_weights_gib": 19.04,
+    "available_kv_cache_gib_without_lora": 21.25,
+    "max_32k_concurrency_without_lora": 2.23,
+    "estimated_bf16_kv_gib_per_32k_stream": 9.53,
+    "rtx5090_32gb_1stream_32k_total_est_gib": 29.6,
+    "rtx4090_24gb_max_bf16_kv_context_tokens_est": 12000
+  },
+  "numerical_gate_passed": true,
+  "lora_decode_tax_pct_c1": {
+    "2k": 19.3,
+    "16k": 16.3,
+    "30.5k": 16.9
+  },
+  "with_dynamic_lora": [
+    {
+      "model": "base_w4a16",
+      "prompt_tokens": 2048,
+      "concurrency": 1,
+      "max_tokens": 256,
+      "ttft_mean_s": 0.866,
+      "per_stream_decode_tps": 42.56,
+      "system_output_tps": 36.56,
+      "peak_kv_usage_pct": 4.38,
+      "peak_vram_mib": 45044
+    },
+    {
+      "model": "stage2_v4_r20",
+      "prompt_tokens": 2048,
+      "concurrency": 1,
+      "max_tokens": 256,
+      "ttft_mean_s": 0.9178,
+      "per_stream_decode_tps": 34.34,
+      "system_output_tps": 30.19,
+      "peak_kv_usage_pct": 4.38,
+      "peak_vram_mib": 45044
+    },
+    {
+      "model": "base_w4a16",
+      "prompt_tokens": 16384,
+      "concurrency": 1,
+      "max_tokens": 256,
+      "ttft_mean_s": 8.6841,
+      "per_stream_decode_tps": 38.9,
+      "system_output_tps": 16.67,
+      "peak_kv_usage_pct": 37.42,
+      "peak_vram_mib": 45044
+    },
+    {
+      "model": "stage2_v4_r20",
+      "prompt_tokens": 16384,
+      "concurrency": 1,
+      "max_tokens": 256,
+      "ttft_mean_s": 9.2533,
+      "per_stream_decode_tps": 32.24,
+      "system_output_tps": 14.81,
+      "peak_kv_usage_pct": 37.42,
+      "peak_vram_mib": 45044
+    },
+    {
+      "model": "base_w4a16",
+      "prompt_tokens": 30500,
+      "concurrency": 1,
+      "max_tokens": 256,
+      "ttft_mean_s": 19.1978,
+      "per_stream_decode_tps": 36.22,
+      "system_output_tps": 9.71,
+      "peak_kv_usage_pct": 40.25,
+      "peak_vram_mib": 45044
+    },
+    {
+      "model": "stage2_v4_r20",
+      "prompt_tokens": 30500,
+      "concurrency": 1,
+      "max_tokens": 256,
+      "ttft_mean_s": 20.1892,
+      "per_stream_decode_tps": 30.31,
+      "system_output_tps": 8.91,
+      "peak_kv_usage_pct": 40.25,
+      "peak_vram_mib": 45044
+    },
+    {
+      "model": "stage2_v4_r20",
+      "prompt_tokens": 2048,
+      "concurrency": 4,
+      "max_tokens": 256,
+      "ttft_mean_s": 3.5633,
+      "per_stream_decode_tps": 31.56,
+      "system_output_tps": 87.01,
+      "peak_kv_usage_pct": 27.6,
+      "peak_vram_mib": 45044
+    },
+    {
+      "model": "stage2_v4_r20",
+      "prompt_tokens": 16384,
+      "concurrency": 4,
+      "max_tokens": 256,
+      "ttft_mean_s": 27.8182,
+      "per_stream_decode_tps": 17.96,
+      "system_output_tps": 22.01,
+      "peak_kv_usage_pct": 65.21,
+      "peak_vram_mib": 45044
+    },
+    {
+      "model": "stage2_v4_r20",
+      "prompt_tokens": 2048,
+      "concurrency": 8,
+      "max_tokens": 256,
+      "ttft_mean_s": 6.4999,
+      "per_stream_decode_tps": 25.58,
+      "system_output_tps": 122.41,
+      "peak_kv_usage_pct": 41.34,
+      "peak_vram_mib": 45044
+    },
+    {
+      "model": "stage2_v4_r20",
+      "prompt_tokens": 16384,
+      "concurrency": 8,
+      "max_tokens": 256,
+      "ttft_mean_s": 49.1855,
+      "per_stream_decode_tps": 10.34,
+      "system_output_tps": 21.44,
+      "peak_kv_usage_pct": 95.76,
+      "peak_vram_mib": 45044
+    },
+    {
+      "model": "base_w4a16",
+      "prompt_tokens": 16384,
+      "concurrency": 8,
+      "max_tokens": 256,
+      "ttft_mean_s": 46.0408,
+      "per_stream_decode_tps": 11.54,
+      "system_output_tps": 23.0,
+      "peak_kv_usage_pct": 95.76,
+      "peak_vram_mib": 45044
+    }
+  ],
+  "without_lora_safe_merge_equivalent": [
+    {
+      "model": "base_w4a16",
+      "prompt_tokens": 2048,
+      "concurrency": 1,
+      "max_tokens": 256,
+      "ttft_mean_s": 0.8667,
+      "per_stream_decode_tps": 42.56,
+      "system_output_tps": 36.7,
+      "peak_kv_usage_pct": 4.56,
+      "peak_vram_mib": 43646
+    },
+    {
+      "model": "base_w4a16",
+      "prompt_tokens": 16384,
+      "concurrency": 1,
+      "max_tokens": 256,
+      "ttft_mean_s": 8.701,
+      "per_stream_decode_tps": 38.51,
+      "system_output_tps": 16.58,
+      "peak_kv_usage_pct": 38.98,
+      "peak_vram_mib": 43646
+    },
+    {
+      "model": "base_w4a16",
+      "prompt_tokens": 30500,
+      "concurrency": 1,
+      "max_tokens": 256,
+      "ttft_mean_s": 19.2377,
+      "per_stream_decode_tps": 36.48,
+      "system_output_tps": 9.72,
+      "peak_kv_usage_pct": 41.92,
+      "peak_vram_mib": 43646
+    },
+    {
+      "model": "base_w4a16",
+      "prompt_tokens": 16384,
+      "concurrency": 4,
+      "max_tokens": 256,
+      "ttft_mean_s": 26.2861,
+      "per_stream_decode_tps": 19.14,
+      "system_output_tps": 23.48,
+      "peak_kv_usage_pct": 67.92,
+      "peak_vram_mib": 43646
+    },
+    {
+      "model": "base_w4a16",
+      "prompt_tokens": 16384,
+      "concurrency": 8,
+      "max_tokens": 256,
+      "ttft_mean_s": 46.3323,
+      "per_stream_decode_tps": 11.14,
+      "system_output_tps": 22.5,
+      "peak_kv_usage_pct": 99.74,
+      "peak_vram_mib": 43646
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "benchmark": "SWE-rebench Lite50 v2 (50 tasks / 37 isolated repositories)",
+  "hardware": "Single consumer NVIDIA RTX 4090 (48GB)",
+  "fixed_model": "gemma-4-31b-it-qat-w4a16-ct + Stage2 V4 r20 (runtime-aliased & numerically verified)",
+  "total_candidate_runs": 60,
+  "distinct_configurations": 51,
+  "cross_host_reference": {
+    "a800_9tool_v4_r20": {
+      "strict": 24,
+      "functional": 25,
+      "submitted": 43,
+      "timeouts": 9,
+      "mean_seconds": 350.2,
+      "generated_tokens": 335137,
+      "bucket_weighted_seconds_per_token": 0.0643
+    },
+    "rtx4090_48gb_9tool_v4_r20": {
+      "strict": 14,
+      "functional": 18,
+      "submitted": 34,
+      "timeouts": 19,
+      "mean_seconds": 389.4,
+      "generated_tokens": 285695,
+      "bucket_weighted_seconds_per_token": 0.0797,
+      "per_token_slowdown_pct": 23.9,
+      "max_kv_usage_percent": 82.8,
+      "strict_losses_vs_a800_total": 12,
+      "strict_losses_timed_out": 9,
+      "strict_losses_functionally_correct": 4
+    }
+  },
+  "summary_rows": [
+    {
+      "name": "six_tool_baseline",
+      "runs": [
+        {
+          "strict": 16,
+          "functional": 19,
+          "submitted": 35,
+          "timeouts": 17
+        },
+        {
+          "strict": 17,
+          "functional": 21,
+          "submitted": 36,
+          "timeouts": 17
+        },
+        {
+          "strict": 19,
+          "functional": 20,
+          "submitted": 35,
+          "timeouts": 16
+        }
+      ],
+      "common_strict_across_runs": 12,
+      "first_request_token_delta": 0
+    },
+    {
+      "name": "native_pytest_receipt_skill",
+      "runs": [
+        {
+          "strict": 17,
+          "functional": 20,
+          "submitted": 38,
+          "timeouts": 14
+        }
+      ],
+      "first_request_token_delta": 881,
+      "tool_count": 10,
+      "skill_script_invocations": 0
+    },
+    {
+      "name": "lightweight_pytest_receipt_shell",
+      "runs": [
+        {
+          "strict": 19,
+          "functional": 21,
+          "submitted": 40,
+          "timeouts": 11
+        },
+        {
+          "strict": 18,
+          "functional": 20,
+          "submitted": 33,
+          "timeouts": 20
+        }
+      ],
+      "common_strict_across_runs": 16,
+      "first_request_token_delta": 98,
+      "tool_count": 6
+    },
+    {
+      "name": "pytest_direct_patch",
+      "runs": [
+        {
+          "strict": 20,
+          "functional": 22,
+          "submitted": 36,
+          "timeouts": 14
+        },
+        {
+          "strict": 19,
+          "functional": 22,
+          "submitted": 36,
+          "timeouts": 16
+        }
+      ],
+      "common_strict_across_runs": 17,
+      "first_request_token_delta": 98,
+      "tool_count": 6,
+      "notes": "Direct replacement drafting inside edit_file + exit-code-preserving /tmp/last-pytest.log receipt"
+    }
+  ]
+}

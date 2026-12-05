@@ -1,0 +1,135 @@
+{
+  "cohort_id": "swe-bench-verified10-v1",
+  "source_dataset": "SWE-bench/SWE-bench_Verified",
+  "source_split": "test",
+  "source_revision": "78f471bf655a3137b2e8a75af1501690ec009ec3",
+  "purpose": "Supplementary repository-isolated evaluation for cross-module repair and compatibility.",
+  "task_count": 10,
+  "repository_count": 2,
+  "repository_counts": {
+    "django/django": 5,
+    "scikit-learn/scikit-learn": 5
+  },
+  "tasks": [
+    {
+      "instance_id": "django__django-11400",
+      "repo": "django/django",
+      "canonical_repo": "django/django",
+      "repo_family": "django/django",
+      "base_commit": "1f8382d34d54061eddc41df6994e20ee38c60907",
+      "version": "3.0",
+      "difficulty": "1-4 hours",
+      "focus": "Admin 关联过滤器与 ORM 关系字段排序",
+      "patch_SHA": "15eacae4cdbd410dc9d6d210a565aaf1466679c654974c820c81398886c6a21f",
+      "normalized_patch_SHA": "bef69e949aa5c6f5f802d1ba46970c7baed2a44182e616e78ca0fb4054a315bb"
+    },
+    {
+      "instance_id": "django__django-11734",
+      "repo": "django/django",
+      "canonical_repo": "django/django",
+      "repo_family": "django/django",
+      "base_commit": "999891bd80b3d02dd916731a7a239e1036174885",
+      "version": "3.0",
+      "difficulty": "15 min - 1 hour",
+      "focus": "排除查询和子查询如何解析 OuterRef",
+      "patch_SHA": "e4e2f3f5febec4ba6e566a4348783425a66d0609c8179b696573f85acef24d8e",
+      "normalized_patch_SHA": "f4e205167e10f835fa28e8921498405a358f71b08c6f485b948b24a32d23a36b"
+    },
+    {
+      "instance_id": "django__django-13121",
+      "repo": "django/django",
+      "canonical_repo": "django/django",
+      "repo_family": "django/django",
+      "base_commit": "ec5aa2161d8015a3fe57dcbbfe14200cd18f0a16",
+      "version": "3.2",
+      "difficulty": "15 min - 1 hour",
+      "focus": "数据库后端的时长表达式兼容性",
+      "patch_SHA": "6c3817c1f9ac977ee2de4d35a570e9edda3fc5c5da703145875f6bb9d0ceab56",
+      "normalized_patch_SHA": "44eb3a625ff8e927d987f99b1373ab8842ceb269acf31c613c760c0315aa2f41"
+    },
+    {
+      "instance_id": "django__django-15629",
+      "repo": "django/django",
+      "canonical_repo": "django/django",
+      "repo_family": "django/django",
+      "base_commit": "694cf458f16b8d340a3195244196980b2dec34fd",
+      "version": "4.1",
+      "difficulty": "1-4 hours",
+      "focus": "数据库排序规则如何传播到外键",
+      "patch_SHA": "50f993edaa94aeef286b9fbcb787a08ad0d09bdb894ca8dc787a736ded879405",
+      "normalized_patch_SHA": "3f2ca3c5f5824e19a442bb669abeb8965c403fc6ac858bd1719db27d9cdae9d3"
+    },
+    {
+      "instance_id": "django__django-16256",
+      "repo": "django/django",
+      "canonical_repo": "django/django",
+      "repo_family": "django/django",
+      "base_commit": "76e37513e22f4d9a01c7f15eee36fe44388e6670",
+      "version": "4.2",
+      "difficulty": "15 min - 1 hour",
+      "focus": "异步关联管理器与关系约束",
+      "patch_SHA": "ad5011a53655f561ee8f084d7373198c8b73c6dfd10eb3593f25205a54d1ed7f",
+      "normalized_patch_SHA": "8d67861f94ceba16795ef55bc56a4f33db8415a4961fa368a090c452274106f5"
+    },
+    {
+      "instance_id": "scikit-learn__scikit-learn-11578",
+      "repo": "scikit-learn/scikit-learn",
+      "canonical_repo": "scikit-learn/scikit-learn",
+      "repo_family": "scikit-learn/scikit-learn",
+      "base_commit": "dd69361a0d9c6ccde0d2353b00b86e0e7541a3e3",
+      "version": "0.20",
+      "difficulty": "15 min - 1 hour",
+      "focus": "多分类交叉验证与概率 scorer",
+      "patch_SHA": "b335bc1b4c076a04737f2ce1d9ada148f0a66b74fa3efcf95cb981ae710803f7",
+      "normalized_patch_SHA": "8f6a70ec7fd9361b1cc97e370c0607a8414feeab708d62b0ddef0764cdeae262"
+    },
+    {
+      "instance_id": "scikit-learn__scikit-learn-14629",
+      "repo": "scikit-learn/scikit-learn",
+      "canonical_repo": "scikit-learn/scikit-learn",
+      "repo_family": "scikit-learn/scikit-learn",
+      "base_commit": "4aded39b5663d943f6a4809abacfa9cae3d7fb6a",
+      "version": "0.22",
+      "difficulty": "15 min - 1 hour",
+      "focus": "多输出分类器与 cross_val_predict 的概率接口",
+      "patch_SHA": "ca103b1d37b3bb1413176609382daee9c33ae0c2bde2dc05300a2bd5287cd8cd",
+      "normalized_patch_SHA": "bff3c02faa81152da1983df7465693f0074b0fbc374721ff9c9adef9c9ceb7cd"
+    },
+    {
+      "instance_id": "scikit-learn__scikit-learn-25102",
+      "repo": "scikit-learn/scikit-learn",
+      "canonical_repo": "scikit-learn/scikit-learn",
+      "repo_family": "scikit-learn/scikit-learn",
+      "base_commit": "f9a1cf072da9d7375d6c2163f68a6038b13b310f",
+      "version": "1.3",
+      "difficulty": "1-4 hours",
+      "focus": "特征选择器与 DataFrame dtype 保留",
+      "patch_SHA": "1112300429f02c451ee124abb1fc98d52605b0f839a41e77b3a08c2292640ab0",
+      "normalized_patch_SHA": "768b29f8a91f15611cd306667c00a4284c5ed9761ff3b89ff5740655291b72f8"
+    },
+    {
+      "instance_id": "scikit-learn__scikit-learn-25747",
+      "repo": "scikit-learn/scikit-learn",
+      "canonical_repo": "scikit-learn/scikit-learn",
+      "repo_family": "scikit-learn/scikit-learn",
+      "base_commit": "2c867b8f822eb7a684f0d5c4359e4426e1c9cfe0",
+      "version": "1.3",
+      "difficulty": "15 min - 1 hour",
+      "focus": "FeatureUnion 合并 pandas 输出时保留索引",
+      "patch_SHA": "cd985cfd10afb83adb9d714fb81873b001a56de5938d93b5a9c7dbb641d3c9b3",
+      "normalized_patch_SHA": "dd204f0fac1bf909dc3485017aebafcac2afe6dab035b6c66970161fadd3fc05"
+    },
+    {
+      "instance_id": "scikit-learn__scikit-learn-26323",
+      "repo": "scikit-learn/scikit-learn",
+      "canonical_repo": "scikit-learn/scikit-learn",
+      "repo_family": "scikit-learn/scikit-learn",
+      "base_commit": "586f4318ffcdfbd9a1093f35ad43e81983740b66",
+      "version": "1.3",
+      "difficulty": "15 min - 1 hour",
+      "focus": "ColumnTransformer 向 remainder estimator 传播配置",
+      "patch_SHA": "a3f339619e90ad5029b1444eaaead5289c97ec9bd0a1c51f2d3635eab39f104f",
+      "normalized_patch_SHA": "57e731f78a1a03456a440a0538fd557289dd86a977f26068823ffab98203421e"
+    }
+  ]
+}

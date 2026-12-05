@@ -1,0 +1,41 @@
+{
+  "protocol_id": "lora-fp32-logits-bf16-roundtrip-v1",
+  "status": "active_default",
+  "FP32": {
+    "base_and_adapter": "full_fp32",
+    "native_PEFT": true,
+    "autocast": false,
+    "TF32": false,
+    "probes": "frozen_before_run; original representative prefix plus language/code/tool probes",
+    "compare": "same input last-position full-vocabulary logits",
+    "metrics": [
+      "max_abs",
+      "mean_abs",
+      "top1_equal"
+    ],
+    "concat_limit_strict_less_than": 0.0001,
+    "safe_merge_limit_strict_less_than": 0.0001,
+    "general_reference_limit": 0.001
+  },
+  "serialization": {
+    "target_dtype": "BF16",
+    "every_parameter_value_and_dtype_exact": true,
+    "explicit_tied_aliases": true,
+    "reload_logits_metrics": [
+      "max_abs",
+      "mean_abs",
+      "top1_equal"
+    ],
+    "preserve_native_nonpersistent_buffers": true,
+    "buffer_dtype_differences": "record values and actual logits; do not fail before comparison solely on dtype"
+  },
+  "completeness": {
+    "no_residual_LoRA_after_full_merge": true,
+    "representative_weight_delta": true,
+    "extra_embedding_lm_head_token_rows": "verify if trained"
+  },
+  "mixed_precision_hidden": "diagnostic only; not the default admission gate",
+  "delivery": "adapter remains native; full model temporary unless explicitly requested",
+  "evidence": "raw logits, per-tensor proof, immutable original errors and SHA readback",
+  "limits": "probe equivalence is not a task-performance guarantee"
+}

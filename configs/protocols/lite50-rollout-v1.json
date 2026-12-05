@@ -1,0 +1,61 @@
+{
+  "protocol_id": "lite50-rollout-v1",
+  "status": "active_default",
+  "reference_eval": "eval/paired_metrics.py",
+  "cohort_sha256": "1e1b932416a9186d971aef3e2ba059b681439b5fe6349a5535e47d64d51705fc",
+  "agent_budget": {
+    "max_time_minutes": 8,
+    "max_tool_calls": 28,
+    "max_turns": 80,
+    "outer_generation_timeout_seconds": 510,
+    "eval_config_timeout_seconds": 240
+  },
+  "generation": {
+    "temperature": 0.2,
+    "top_p": 0.95,
+    "max_output_tokens": 8192,
+    "thinking_budget": 4096,
+    "include_thoughts": true
+  },
+  "harness": {
+    "sandbox": "docker",
+    "context_cache": {
+      "min_tokens": 2048,
+      "ttl_seconds": 1800,
+      "cache_intervals": 10
+    },
+    "events_compaction": {
+      "compaction_interval": 15,
+      "overlap_size": 2,
+      "token_threshold": 14336,
+      "event_retention_size": 5
+    },
+    "active_tools": [
+      "run_command",
+      "read_file",
+      "edit_file",
+      "write_file",
+      "get_status",
+      "submit_patch"
+    ]
+  },
+  "serving": {
+    "reference_gpu": "A800",
+    "tensor_parallel_size": 1,
+    "task_concurrency": 8,
+    "max_model_len": 32768,
+    "max_num_seqs": 8,
+    "max_num_batched_tokens": 8192,
+    "dtype": "bfloat16",
+    "gpu_memory_utilization": 0.9,
+    "tool_call_parser": "gemma4",
+    "reasoning_parser": "gemma4",
+    "reasoning_config": {
+      "reasoning_start_str": "<|channel>",
+      "reasoning_end_str": "<channel|>"
+    },
+    "enable_auto_tool_choice": true,
+    "scheduler_reserve_full_isl": false
+  },
+  "cohort_manifest": "eval/lite50_v2_manifest.json"
+}

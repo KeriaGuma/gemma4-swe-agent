@@ -1,0 +1,7 @@
+{
+  "cohort_id": "demo-cohort-2",
+  "tasks": [
+    {"instance_id": "example-org__demo-parser-101", "repo": "example-org/demo-parser"},
+    {"instance_id": "example-org__demo-cache-202", "repo": "example-org/demo-cache"}
+  ]
+}

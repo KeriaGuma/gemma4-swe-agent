@@ -1,0 +1,93 @@
+{
+  "benchmark": "SWE-rebench Lite50 v2 (50 tasks / 37 isolated repositories)",
+  "hardware": "Single NVIDIA A800-SXM4-80GB",
+  "protocol": {
+    "base_model": "gemma-4-31b-it-qat-w4a16-ct",
+    "concurrency": 8,
+    "context_limit": 32768,
+    "agent_timeout_seconds": 480,
+    "outer_timeout_seconds": 510,
+    "max_tool_calls": 28,
+    "max_turns": 80,
+    "sampling": {
+      "temperature": 0.2,
+      "top_p": 0.95,
+      "max_output_tokens": 8192,
+      "thinking_budget": 4096
+    }
+  },
+  "runs": [
+    {
+      "name": "base_no_lora",
+      "adapter_rank": 0,
+      "strict_resolved": 18,
+      "functional_resolved": 19,
+      "explicit_submissions": 37,
+      "timeouts": 14,
+      "mean_student_seconds": 351.2,
+      "notes": "No LoRA baseline"
+    },
+    {
+      "name": "stage1_oec_mix_v3_clean",
+      "adapter_rank": 16,
+      "training_tasks": 312,
+      "supervised_tokens": 133221,
+      "optimizer_updates": 51,
+      "strict_resolved": 18,
+      "functional_resolved": 20,
+      "timeouts": 12,
+      "notes": "OEC mixed trajectories + token-level loss mask cleaning (52 noisy outputs / 7,389 tokens masked)"
+    },
+    {
+      "name": "stage2_v4_progressive_lora",
+      "adapter_rank": 20,
+      "training_tasks": 406,
+      "training_records": 456,
+      "supervised_tokens": 78217,
+      "input_tokens": 4342573,
+      "max_pack_tokens": 24558,
+      "peak_vram_gib": 72.65,
+      "optimizer_updates": 32,
+      "fp32_stacked_vs_r20_max_abs": 6.22e-05,
+      "fp32_r20_vs_safe_merge_max_abs": 5.89e-05,
+      "bf16_reload_max_abs": 0.0,
+      "strict_resolved": 24,
+      "functional_resolved": 25,
+      "explicit_submissions": 43,
+      "timeouts": 9,
+      "mean_student_seconds": 350.2,
+      "verified10_resolved": 1,
+      "notes": "Frozen V3 r16 + incremental r4 (LR 3e-6) concatenated to r20; +12 pp strict resolve rate over base"
+    },
+    {
+      "name": "sampling_sft_100",
+      "adapter_rank": 24,
+      "training_episodes": 100,
+      "training_records": 452,
+      "supervised_tokens": 25692,
+      "optimizer_updates": 39,
+      "strict_resolved": 20,
+      "functional_resolved": 21,
+      "explicit_submissions": 42,
+      "timeouts": 13,
+      "verified10_resolved": 2,
+      "notes": "Frozen V4 r20 + incremental r4 rejection-sampled SFT"
+    },
+    {
+      "name": "offline_tree_grpo_areal",
+      "adapter_rank": 24,
+      "groups": 246,
+      "trajectories": 984,
+      "action_tokens": 4622046,
+      "positive_rewards": 390,
+      "optimizer_updates": 50,
+      "strict_resolved": 20,
+      "functional_resolved": 21,
+      "explicit_submissions": 41,
+      "timeouts": 11,
+      "mean_student_seconds": 355.3,
+      "verified10_resolved": 1,
+      "notes": "AReaL tree-structured offline GRPO; post-audit revealed 82/246 groups (33.3%) came from a heterogeneous 4090 shard with silent LoRA key mismatch"
+    }
+  ]
+}

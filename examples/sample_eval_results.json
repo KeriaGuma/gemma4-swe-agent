@@ -1,0 +1,54 @@
+[
+  {
+    "instance_id": "example-org__demo-parser-101",
+    "arm": "real",
+    "resolved": true,
+    "patch_submitted": true,
+    "primary_success": true,
+    "agent_error": null,
+    "agent_loop_seconds": 184.5,
+    "student_elapsed_seconds": 192.0,
+    "usage": {"prompt_tokens": 18200, "completion_tokens": 2140, "cached_tokens": 11500},
+    "llm_calls": 6,
+    "tool_calls": 5
+  },
+  {
+    "instance_id": "example-org__demo-parser-101",
+    "arm": "base",
+    "resolved": true,
+    "patch_submitted": false,
+    "primary_success": false,
+    "agent_error": "Agent timeout after 480s",
+    "agent_loop_seconds": 480.2,
+    "student_elapsed_seconds": 488.0,
+    "usage": {"prompt_tokens": 26400, "completion_tokens": 3910, "cached_tokens": 14100},
+    "llm_calls": 11,
+    "tool_calls": 10
+  },
+  {
+    "instance_id": "example-org__demo-cache-202",
+    "arm": "real",
+    "resolved": true,
+    "patch_submitted": true,
+    "primary_success": true,
+    "agent_error": null,
+    "agent_loop_seconds": 212.0,
+    "student_elapsed_seconds": 220.4,
+    "usage": {"prompt_tokens": 19500, "completion_tokens": 2400, "cached_tokens": 12000},
+    "llm_calls": 7,
+    "tool_calls": 6
+  },
+  {
+    "instance_id": "example-org__demo-cache-202",
+    "arm": "base",
+    "resolved": true,
+    "patch_submitted": true,
+    "primary_success": true,
+    "agent_error": null,
+    "agent_loop_seconds": 298.0,
+    "student_elapsed_seconds": 308.6,
+    "usage": {"prompt_tokens": 22100, "completion_tokens": 2850, "cached_tokens": 13200},
+    "llm_calls": 9,
+    "tool_calls": 8
+  }
+]

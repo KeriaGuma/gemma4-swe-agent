@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "policy": "Repository-level fail-closed isolation before any training or trajectory collection.",
+  "cohorts": [
+    {
+      "id": "swe-rebench-lite50-v2",
+      "path": "eval/lite50_v2_manifest.json",
+      "sha256": "1e1b932416a9186d971aef3e2ba059b681439b5fe6349a5535e47d64d51705fc",
+      "exclude_repository": true
+    },
+    {
+      "id": "swe-bench-verified10-v1",
+      "path": "eval/verified10_manifest.json",
+      "sha256": "070d9e6f306eb78cb5f9bc1d5732d7ff2a42731f0b7b08bd098ee7f65ff48af6",
+      "exclude_repository": true
+    }
+  ]
+}

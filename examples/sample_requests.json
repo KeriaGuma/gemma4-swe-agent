@@ -1,0 +1,34 @@
+[
+  {
+    "tools": [{"type": "function", "function": {"name": "run_command"}}],
+    "messages": [
+      {"role": "user", "content": "Fix edge-case parsing in parser.py"},
+      {
+        "role": "assistant",
+        "tool_calls": [
+          {
+            "id": "call_pytest_1",
+            "function": {"name": "run_command", "arguments": "{\"command\": \"pytest -q tests/test_parser.py\"}"}
+          }
+        ]
+      },
+      {
+        "role": "tool",
+        "tool_call_id": "call_pytest_1",
+        "content": "{\"exit_code\": 1, \"stdout\": \"FAILED tests/test_parser.py::test_empty_header - AssertionError\"}"
+      }
+    ]
+  },
+  {
+    "tools": [{"type": "function", "function": {"name": "run_command"}}],
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {"type": "text", "text": "For context:"},
+          {"type": "text", "text": "Previously ran tests and observed a failure in the parser module."}
+        ]
+      }
+    ]
+  }
+]

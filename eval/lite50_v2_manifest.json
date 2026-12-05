@@ -1,0 +1,356 @@
+{
+  "cohort_id": "swe-rebench-lite50-v2",
+  "source_dataset": "nebius/SWE-rebench-leaderboard",
+  "source_split": "test",
+  "source_revision": "34d5a58864acf91613740a09ec5d205228dcfa39",
+  "license": "cc-by-4.0",
+  "task_count": 50,
+  "repository_count": 37,
+  "max_tasks_per_repository": 3,
+  "patch_scope_counts": {
+    "2_3_files": 22,
+    "1_file": 24,
+    "4plus_files": 4
+  },
+  "repository_counts": {
+    "datamodel-code-generator/datamodel-code-generator": 3,
+    "youssofal/mtplx": 1,
+    "schemathesis/schemathesis": 1,
+    "sympy/sympy": 3,
+    "getmoto/moto": 1,
+    "marshmallow-code/marshmallow-sqlalchemy": 3,
+    "opsmill/infrahub-sdk-python": 1,
+    "python-wheel-build/fromager": 2,
+    "newton-physics/newton": 2,
+    "ultrabug/py3status": 1,
+    "unit8co/darts": 1,
+    "isledecomp/reccmp": 2,
+    "darma-tasking/lb-analysis-framework": 1,
+    "stfc/psyclone": 2,
+    "pgmpy/pgmpy": 1,
+    "django-guardian/django-guardian": 1,
+    "oemof/oemof-solph": 1,
+    "pasqal-io/pulser": 1,
+    "scipp/plopp": 3,
+    "brianpugh/cyclopts": 1,
+    "ua-parser/uap-python": 1,
+    "aunsiels/pyformlang": 2,
+    "openai/openai-agents-python": 1,
+    "sktime/skpro": 1,
+    "google/adk-python": 1,
+    "allenneuraldynamics/aind-data-schema": 1,
+    "mlte-team/mlte": 1,
+    "raullenchai/rapid-mlx": 1,
+    "aws-cloudformation/cfn-lint": 1,
+    "gerlero/foamlib": 1,
+    "hynek/svcs": 1,
+    "sphinx-doc/sphinx": 1,
+    "qbraid/pyqasm": 1,
+    "google/secops-wrapper": 1,
+    "simonw/files-to-prompt": 1,
+    "jsonpickle/jsonpickle": 1,
+    "biopython/biopython": 1
+  },
+  "tasks": [
+    {
+      "instance_id": "sphinx-doc__sphinx-13382",
+      "repo": "sphinx-doc/sphinx",
+      "base_commit": "8ef07089eeb3082f23338f18519d8cc96fd38b43",
+      "created_at": "2025-02-21 21:06:26"
+    },
+    {
+      "instance_id": "marshmallow-code__marshmallow-sqlalchemy-640",
+      "repo": "marshmallow-code/marshmallow-sqlalchemy",
+      "base_commit": "11971438fe15f1110136c59df68a8be30fb1d526",
+      "created_at": "2025-01-11 14:54:41"
+    },
+    {
+      "instance_id": "gerlero__foamlib-315",
+      "repo": "gerlero/foamlib",
+      "base_commit": "3ca383de60c17cada3b91a5673d14b41096e470b",
+      "created_at": "2025-01-08 20:23:33"
+    },
+    {
+      "instance_id": "koxudaxi__datamodel-code-generator-3070",
+      "repo": "koxudaxi/datamodel-code-generator",
+      "base_commit": "5dcbc09a9086febf62e92f11b88215584d3a5c45",
+      "created_at": "2026-04-04 06:59:19"
+    },
+    {
+      "instance_id": "koxudaxi__datamodel-code-generator-2996",
+      "repo": "koxudaxi/datamodel-code-generator",
+      "base_commit": "34b7d29a52765b2c6f3da920bc525bf37f0db624",
+      "created_at": "2026-02-14 06:19:51"
+    },
+    {
+      "instance_id": "youssofal__mtplx-21",
+      "repo": "youssofal/MTPLX",
+      "base_commit": "c06cc13286e86d9ff3d2e3b991eba327549c534b",
+      "created_at": "2026-05-07 19:59:26"
+    },
+    {
+      "instance_id": "schemathesis__schemathesis-3291",
+      "repo": "schemathesis/schemathesis",
+      "base_commit": "e18bdf48caa9bd32ab7b2db5984418d5c1f397f2",
+      "created_at": "2025-11-07 16:33:12"
+    },
+    {
+      "instance_id": "sympy__sympy-28183",
+      "repo": "sympy/sympy",
+      "base_commit": "05989069585d736f4014770c3b408ab2f068ad02",
+      "created_at": "2025-06-25 00:28:28"
+    },
+    {
+      "instance_id": "getmoto__moto-9727",
+      "repo": "getmoto/moto",
+      "base_commit": "205025bdfc302aec5e2f2eed20f1b58830b24914",
+      "created_at": "2026-02-09 16:57:30"
+    },
+    {
+      "instance_id": "sympy__sympy-27708",
+      "repo": "sympy/sympy",
+      "base_commit": "715492717df410968e83efdd35a9ed135f2ec2de",
+      "created_at": "2025-03-06 21:49:55"
+    },
+    {
+      "instance_id": "qBraid__pyqasm-120",
+      "repo": "qBraid/pyqasm",
+      "base_commit": "3405be900238678687aac7a2a2decc449358f431",
+      "created_at": "2025-01-09 01:15:29"
+    },
+    {
+      "instance_id": "mlte-team__mlte-809",
+      "repo": "mlte-team/mlte",
+      "base_commit": "e76d1e8e58a386f1bc13dbb0e7fc3b50ba3a5a28",
+      "created_at": "2025-11-13 17:49:43"
+    },
+    {
+      "instance_id": "marshmallow-code__marshmallow-sqlalchemy-648",
+      "repo": "marshmallow-code/marshmallow-sqlalchemy",
+      "base_commit": "ac438d6d175ac378e8f3c0d1a78aec99e5077ff4",
+      "created_at": "2025-01-12 05:23:50"
+    },
+    {
+      "instance_id": "opsmill__infrahub-sdk-python-476",
+      "repo": "opsmill/infrahub-sdk-python",
+      "base_commit": "8d8988336838f6d6d604cbefe6194751a4d9ce2e",
+      "created_at": "2025-07-22 06:36:45+00:00"
+    },
+    {
+      "instance_id": "jsonpickle__jsonpickle-588",
+      "repo": "jsonpickle/jsonpickle",
+      "base_commit": "8fcc1a7a0d22943d8343453b6532aaed45d445d3",
+      "created_at": "2026-01-12 16:20:27"
+    },
+    {
+      "instance_id": "biopython__biopython-5005",
+      "repo": "biopython/biopython",
+      "base_commit": "11728693973fafcce459cf65c0450d579fd81b18",
+      "created_at": "2025-06-06 15:06:38"
+    },
+    {
+      "instance_id": "simonw__files-to-prompt-44",
+      "repo": "simonw/files-to-prompt",
+      "base_commit": "fdca384b1ca8dcabd87bf81cd7a113279a21ada7",
+      "created_at": "2025-02-19 03:48:37"
+    },
+    {
+      "instance_id": "python-wheel-build__fromager-1106",
+      "repo": "python-wheel-build/fromager",
+      "base_commit": "f82c1e64a027060c3e25090f6a4a4d7f4e3d985d",
+      "created_at": "2026-05-04 11:13:36"
+    },
+    {
+      "instance_id": "newton-physics__newton-1653",
+      "repo": "newton-physics/newton",
+      "base_commit": "36e8adacaf011705ea57e995a713d6e77c85e280",
+      "created_at": "2026-02-16 14:47:26"
+    },
+    {
+      "instance_id": "ultrabug__py3status-2286",
+      "repo": "ultrabug/py3status",
+      "base_commit": "51eb2dfe4fba47ebe2f754beb051fbdb194c5d3a",
+      "created_at": "2025-05-15 12:36:45"
+    },
+    {
+      "instance_id": "unit8co__darts-3065",
+      "repo": "unit8co/darts",
+      "base_commit": "6bfda77e4afc9c123740ab6cc52ca39a7ab92d84",
+      "created_at": "2026-04-10 23:06:13"
+    },
+    {
+      "instance_id": "isledecomp__reccmp-166",
+      "repo": "isledecomp/reccmp",
+      "base_commit": "2a9bda1b7234ed806a7a066d34763be5820daf22",
+      "created_at": "2025-07-05 07:51:17+00:00"
+    },
+    {
+      "instance_id": "python-wheel-build__fromager-1124",
+      "repo": "python-wheel-build/fromager",
+      "base_commit": "5fd5d20ff117279b938f003a5a0de18292fbbb83",
+      "created_at": "2026-05-07 03:47:42"
+    },
+    {
+      "instance_id": "sympy__sympy-28467",
+      "repo": "sympy/sympy",
+      "base_commit": "4580fd6403157037596807bafb2c97b42246e1f3",
+      "created_at": "2025-10-14 22:34:26"
+    },
+    {
+      "instance_id": "DARMA-tasking__LB-analysis-framework-585",
+      "repo": "DARMA-tasking/LB-analysis-framework",
+      "base_commit": "7c811843c9b6cd8ad7732b4a351eb74fc8c6f614",
+      "created_at": "2025-01-29 08:23:13"
+    },
+    {
+      "instance_id": "google__adk-python-3088",
+      "repo": "google/adk-python",
+      "base_commit": "b17c8f19e5fc67180d1bdc621f84cd43e357571c",
+      "created_at": "2025-10-03 21:08:25"
+    },
+    {
+      "instance_id": "stfc__PSyclone-3000",
+      "repo": "stfc/PSyclone",
+      "base_commit": "f908a27612dbfcc54c4de4a13f339602da49106b",
+      "created_at": "2025-05-20 11:44:06"
+    },
+    {
+      "instance_id": "pgmpy__pgmpy-3137",
+      "repo": "pgmpy/pgmpy",
+      "base_commit": "da98466c0a79cb416562e450d85699aedc10f422",
+      "created_at": "2026-03-22 09:18:02"
+    },
+    {
+      "instance_id": "newton-physics__newton-1582",
+      "repo": "newton-physics/newton",
+      "base_commit": "31c5ba425da2b3443998402dedfbb9dc9cfca5e3",
+      "created_at": "2026-02-09 12:19:04"
+    },
+    {
+      "instance_id": "django-guardian__django-guardian-904",
+      "repo": "django-guardian/django-guardian",
+      "base_commit": "d9f15f2249ec75316723f34b3659ad0ff2822d91",
+      "created_at": "2025-09-06 23:39:28"
+    },
+    {
+      "instance_id": "oemof__oemof-solph-1180",
+      "repo": "oemof/oemof-solph",
+      "base_commit": "f4c061a0bba0701269546e3c54e9cbcb4ee8987b",
+      "created_at": "2025-03-14 20:12:32"
+    },
+    {
+      "instance_id": "pasqal-io__Pulser-865",
+      "repo": "pasqal-io/Pulser",
+      "base_commit": "3bb4a3f6c82d76415b2791d67f1e6aa3e389094d",
+      "created_at": "2025-05-16 09:22:53"
+    },
+    {
+      "instance_id": "scipp__plopp-445",
+      "repo": "scipp/plopp",
+      "base_commit": "46c48e4084d63c926cee00f1567c86a2e615b8f1",
+      "created_at": "2025-04-25 06:55:57"
+    },
+    {
+      "instance_id": "isledecomp__reccmp-142",
+      "repo": "isledecomp/reccmp",
+      "base_commit": "e425c3a30c9da25269b0e453529c28280c40f650",
+      "created_at": "2025-06-18 03:42:45"
+    },
+    {
+      "instance_id": "scipp__plopp-459",
+      "repo": "scipp/plopp",
+      "base_commit": "a99d641794bc9c7ee7921790610bba771861d136",
+      "created_at": "2025-06-18 20:57:16"
+    },
+    {
+      "instance_id": "hynek__svcs-140",
+      "repo": "hynek/svcs",
+      "base_commit": "f8585ce9f8fe6df9da4cf405cec1e03f4708be26",
+      "created_at": "2025-09-10 14:10:27"
+    },
+    {
+      "instance_id": "BrianPugh__cyclopts-609",
+      "repo": "BrianPugh/cyclopts",
+      "base_commit": "06d8f0ec532d147e974cd729c9bd8ed1db196478",
+      "created_at": "2025-10-16 13:05:59"
+    },
+    {
+      "instance_id": "google__secops-wrapper-119",
+      "repo": "google/secops-wrapper",
+      "base_commit": "08f4655248d62340e0aa4d22f044c5a30d665872",
+      "created_at": "2025-09-17 09:26:19"
+    },
+    {
+      "instance_id": "aws-cloudformation__cfn-python-lint-4368",
+      "repo": "aws-cloudformation/cfn-python-lint",
+      "base_commit": "e52850cf757a93a58d0535e775810a9e3f752792",
+      "created_at": "2026-02-10 20:18:02"
+    },
+    {
+      "instance_id": "ua-parser__uap-python-255",
+      "repo": "ua-parser/uap-python",
+      "base_commit": "5f5f3387a5b19908ed015d36ccfd16d716db07fd",
+      "created_at": "2025-02-01 13:48:32"
+    },
+    {
+      "instance_id": "stfc__PSyclone-2999",
+      "repo": "stfc/PSyclone",
+      "base_commit": "9a5a1420dd52b464d9ae09e8d38ce9841405159a",
+      "created_at": "2025-05-20 09:29:06"
+    },
+    {
+      "instance_id": "marshmallow-code__marshmallow-sqlalchemy-645",
+      "repo": "marshmallow-code/marshmallow-sqlalchemy",
+      "base_commit": "52741e6aa9ca0883499a56e7da482606f6feebe7",
+      "created_at": "2025-01-11 19:13:03"
+    },
+    {
+      "instance_id": "Aunsiels__pyformlang-35",
+      "repo": "Aunsiels/pyformlang",
+      "base_commit": "04d769ab7da44a7ae80eec49661c0b03fdcd0bac",
+      "created_at": "2025-05-09 13:12:04"
+    },
+    {
+      "instance_id": "koxudaxi__datamodel-code-generator-2998",
+      "repo": "koxudaxi/datamodel-code-generator",
+      "base_commit": "2b659f001e744e1e95e464ab0d613fae0122bc01",
+      "created_at": "2026-02-14 06:35:10"
+    },
+    {
+      "instance_id": "openai__openai-agents-python-2144",
+      "repo": "openai/openai-agents-python",
+      "base_commit": "509ddda77841ac1a6ce399e0d5fccde71a0a2f38",
+      "created_at": "2025-12-03 19:21:23"
+    },
+    {
+      "instance_id": "sktime__skpro-574",
+      "repo": "sktime/skpro",
+      "base_commit": "89e2da48fb4dae20634d160b02f1aa047b2ee51b",
+      "created_at": "2025-08-01 18:24:43+00:00"
+    },
+    {
+      "instance_id": "allenneuraldynamics__aind-data-schema-1677",
+      "repo": "AllenNeuralDynamics/aind-data-schema",
+      "base_commit": "c1d1457d99927bdf79dbbdc6194e6449561c57e9",
+      "created_at": "2026-01-05 22:24:41"
+    },
+    {
+      "instance_id": "scipp__plopp-437",
+      "repo": "scipp/plopp",
+      "base_commit": "5810660ed35a509c6d7d32cdf8cb56a6b9dd7f32",
+      "created_at": "2025-04-09 14:16:42"
+    },
+    {
+      "instance_id": "Aunsiels__pyformlang-32",
+      "repo": "Aunsiels/pyformlang",
+      "base_commit": "04d769ab7da44a7ae80eec49661c0b03fdcd0bac",
+      "created_at": "2025-05-08 11:03:53"
+    },
+    {
+      "instance_id": "raullenchai__rapid-mlx-227",
+      "repo": "raullenchai/Rapid-MLX",
+      "base_commit": "1d2474619a707a9bf68a3d6aefb323eb7c359038",
+      "created_at": "2026-05-05 17:39:40"
+    }
+  ]
+}
